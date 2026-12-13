@@ -33,3 +33,13 @@ crashlytics-build.properties
 CLAUDE.md
 /affiche/*
 !/affiche/affiche_regles.pdf
+
+# Originaux photo/vidéo (trop gros)
+/docs/media/*.HEIC
+/docs/media/*.heic
+/docs/media/*.MOV
+/docs/media/*.mov
+/docs/media/originaux/
+/docs/media/*.mp4
+/docs/media/*_1200.png
+/docs/media/maquette de base*
