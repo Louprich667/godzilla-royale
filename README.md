@@ -2,7 +2,7 @@
 
 Un jeu de plateau **physique + numérique** : la carte d'un quartier de Bruxelles est **projetée sur une maquette 3D**, une IA cherche son chemin dans les rues jusqu'à l'école (ISIB), et le joueur la bloque en posant **une vraie figurine de Godzilla** sur la maquette. Une webcam voit la figurine en temps réel.
 
-Projet réalisé seul pour **Brotatu**, événement jeu vidéo bruxellois accueilli cette année par la **HE2B ISIB**.
+Projet réalisé seul pour **Brotaru**, événement jeu vidéo bruxellois accueilli cette année par la **HE2B ISIB**.
 
 <!-- Remplacer par une vraie photo/vidéo : docs/media/... -->
 ![Démo](docs/media/demo.gif)
