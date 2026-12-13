@@ -2,7 +2,7 @@
 
 Un jeu de plateau **physique + numérique**. La maquette reproduit fidèlement le vrai quartier de la **Rue Royale** à Bruxelles et la **HE2B ISIB**, l'école où je suis étudiant. La carte est **projetée sur la maquette 3D**, une IA cherche son chemin dans les rues jusqu'à l'ISIB, et le joueur la bloque en posant **une vraie figurine de Godzilla** sur la maquette. Une webcam voit la figurine en temps réel.
 
-Projet réalisé seul pour **Brotaru**, rendez-vous mensuel du jeu vidéo à Bruxelles, accueilli ce mois-ci par la **HE2B ISIB**.
+Projet réalisé pour **Brotaru**, rendez-vous mensuel du jeu vidéo à Bruxelles, accueilli ce mois-ci par la **HE2B ISIB**.
 
 <p align="center">
   <img src="docs/media/godzilla_royale_carre.jpg" width="49%" alt="La maquette, la carte projetée, Godzilla et la victoire">
