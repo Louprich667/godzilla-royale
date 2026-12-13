@@ -1,0 +1,35 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+.vs/
+.vscode/
+*.apk
+*.aab
+crashlytics-build.properties
+
+# Fichiers perso / gros / sous licence
+/sauvegardes/
+/pour_ami/
+/impression_3d/
+/docs/historique-*.md
+/Outils/echantillons_voix/
+*.stl
+/*.png
+/journal.txt
+/affiche$f.pdf
+CLAUDE.md
+/affiche/*
+!/affiche/affiche_regles.pdf
